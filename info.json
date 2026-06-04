@@ -1,0 +1,23 @@
+{
+	"1.7.6": {
+		"cdn": "https://dl.hasslecdn.com/game/1.7.3.6",
+		"StandaloneWindows": {
+			"version": "1.7.5",
+			"resourcesVersion": 201
+		},
+		"Android": {
+			"version": "1.7.5",
+			"resourcesVersion": 209
+		},
+		"iOS": {
+			"version": "1.7.5",
+			"resourcesVersion": 201
+		},
+		"servers": {
+			"T": {
+				"name": "CLARM RP",
+				"ip": "188.127.241.74",
+				"port": 2879
+			}
+		}
+	},
